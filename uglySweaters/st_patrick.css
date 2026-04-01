@@ -1,0 +1,143 @@
+:root {
+  --Black: #000;
+  --White: #faf5e4;
+  --Gold: #f8b400;
+
+  --Green: #2c786c;
+  --DarkGreen: #004445;
+}
+
+
+.flex-container > div {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 100%;
+  background-image: linear-gradient(var(--DarkGreen) 60%, var(--Green));
+  justify-content: center;
+  align-items: center; 
+  position: relative;
+}
+
+
+.main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+/* Vert 300 H 600, Hort w 950 v 330 */
+
+.outer_frame {
+  width: 600px;
+  height: 500px;
+  border: 12px var(--Gold) double;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  flex-direction: row;
+  background-color: green;
+}
+
+
+.subject {
+	display: flex;
+	justify-content: center;
+	position: absolute; 
+	overflow: visible;
+	margin-top: 5px;
+	flex-direction: row;
+    width: 400px;
+  height: 400px;
+  justify-content: center;
+  align-items: center;
+/*	filter: drop-shadow(0 0 1.5rem white); */
+}
+
+.shamrock {
+  width: 250px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.shamrock_circle {
+  width: 60px;
+  height: 60px;
+  background-color: var(--DarkGreen);
+ position: relative;
+
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -o-border-radius: 50%;
+}
+
+.shamrock_circle:before, .shamrock_circle:after {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background-color: var(--DarkGreen);
+
+  content: '';
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -o-border-radius: 50%;
+}
+
+/* moving the circles */
+.shamrock_circle:before {
+  bottom: 0;
+  left: -40px;
+}
+
+.shamrock_circle:after {
+  top: -40px;
+  right: 0;
+}
+
+.shamrock_square {
+  width: 60px;
+  height: 60px;
+  background-color: var(--DarkGreen);
+  position: absolute;
+}
+/*Rotate the whole shamrock */
+
+.top {
+  -webkit-transform: rotate(45deg);
+  -moz-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  -o-transform: rotate(45deg);
+  transform: rotate(45deg);
+  
+}
+
+.left {
+  -webkit-transform: rotate(130deg);
+
+  transform: rotate(130deg);
+}
+
+.right {
+  -webkit-transform: rotate(-130deg);
+
+  transform: rotate(-130deg);
+
+}
+
+.bottom {
+  -webkit-transform: rotate(-45deg);
+  -moz-transform: rotate(-45deg);
+  -ms-transform: rotate(-45deg);
+  -o-transform: rotate(-45deg);
+  transform: rotate(-45deg);
+  position: absolute;
+
+}
+
