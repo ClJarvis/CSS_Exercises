@@ -1,0 +1,260 @@
+:root {
+	--MainPurple: #7d3b74;  /*#3d8425; */
+	--DarkPurple: #1f1d21;
+	--Yellow: #ffd700;
+	--DarkGreen: #164a0c;
+	--LgGreen: #00ff58;
+	--HighlightGreen: #85f275;
+	--Blue: #0028ff;
+	--Pink: #ff00a7;
+	--Purple: #fdebd0; /* #ffebcd*/
+	--Red: #ff0000f2;
+
+	--Bubbles: #e7feff;
+	--ItalianSkyBlue: #b2ffff;
+
+	--LightSalmonPink: #ff9999;
+	--LightSalmon: #ffa07a;
+	--Salmon: #fa8072;
+	--DarkSalmon: #e9967a;
+
+
+}	
+
+body {
+	overflow: hidden;
+	padding: 0;
+	margin: 0;
+	
+}
+
+.main {
+	background: linear-gradient(to bottom, var(--DarkPurple), var(--MainPurple));
+	height: 75%;
+	width: 90vw;
+	padding: 100px;
+	flex-wrap: wrap;
+	flex-direction: row;
+}
+
+.flex-container > div {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+
+/* SWEATER SWEATER     ////// */
+
+ .sweater {
+	height: 100%;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background: transparent; 
+    flex-direction: row;
+
+}
+.collar, .base, .redzagtop, .redzagbttm, .toprow, .secndrow  {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  width: 100%;
+  justify-content: center;
+  align-items: center; 
+  position: relative;
+  z-index: 99;
+}
+
+
+.collar, .base {
+  flex-direction: row;
+  flex-wrap: nowrap;
+  width: 100%;
+  justify-content: center;
+  align-items: center; 
+  position: relative;
+}
+
+
+.stitch{
+	height: 30px;
+	width: 10%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 4px; 
+}
+
+
+.torso {
+	height: 75%;
+	width: 100%;
+}
+
+
+
+
+
+/* CHARACTER    //////////////// */
+
+.character {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	position: absolute; 
+	overflow: visible;
+	margin: -10px 0 0 0;
+}
+
+.egg {
+	height: 364px;
+	width: 225px;
+	aspect-ratio: 3 / 4;
+	border-radius: 100% / 125% 125% 80% 80%;
+
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+
+
+	margin-left: 30px; 
+	overflow: hidden;
+	border: 2px var(--DarkPurple) solid;
+}
+
+
+/* Real Eggs   */
+
+.egg_white {
+	height: 330px;
+	width: 200px;
+
+	background:
+	linear-gradient(to bottom,
+		blanchedalmond, antiquewhite, beige, ghostwhite);
+	border-color: #6b6b6b;
+	  filter: drop-shadow(0 0 0.75rem #6b6b6b);
+ 	box-shadow: inset -25px -25px 40px rgba(0,0,0,.5);
+}
+
+.egg_brown {
+	background:
+	linear-gradient(to bottom,
+		blanchedalmond, wheat, burlywood, #c19a6b );
+	  filter: drop-shadow(0 0 0.75rem black);
+	box-shadow: inset -25px -25px 40px rgba(0,0,0,.5);
+
+}
+
+.egg_blue {
+	height: 379px;
+	width: 244px;
+	background:
+	linear-gradient(to bottom,
+		lightcyan, var(--Bubbles), var(--ItalianSkyBlue), powderblue);
+	  filter: drop-shadow(0 0 0.75rem black);
+	box-shadow: inset -25px -25px 40px rgba(0,0,0,.5);
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+
+
+}
+
+.egg_salmon {
+	height: 415px;
+	width: 275px;
+	aspect-ratio: 3 / 4;
+    background:
+	linear-gradient(to bottom,
+		var(--LightSalmonPink), var(--LightSalmon), var(--DarkSalmon), var(--Salmon));
+	  filter: drop-shadow(0 0 0.75rem black);
+	box-shadow: inset -25px -25px 40px rgba(0,0,0,.5);
+
+}
+
+.egg_purple {
+    background: 
+linear-gradient(
+      var(--Purple) 30%, 
+      var(--Blue)
+    );
+  filter: drop-shadow(0 0 0.75rem black);
+  box-shadow: inset -25px -25px 40px rgba(0,0,0,.5);
+
+}
+
+
+.egg_pink{
+	    background: 
+    linear-gradient(to bottom right, var(--Pink), 
+        white );
+      filter: drop-shadow(0 0 0.75rem black);
+  box-shadow: inset -25px -25px 40px rgba(0,0,0,.5);  
+}
+
+
+.egg_green{
+	height: 415px;
+	width: 275px;
+	aspect-ratio: 3 / 4;
+    background:
+	linear-gradient(to bottom,
+		var(--HighlightGreen), var(--LgGreen), var(--DarkGreen));
+	  filter: drop-shadow(0 0 0.75rem black);
+	box-shadow: inset -25px -25px 40px rgba(0,0,0,.5);;
+}
+
+.egg_radial {
+    background: 
+radial-gradient(
+      var(--Purple) 30%, 
+      var(--Blue)
+    );
+  filter: drop-shadow(0 0 0.75rem black);
+  box-shadow: inset -25px -25px 40px rgba(0,0,0,.5);
+}
+
+.egg_3color {
+  background: linear-gradient(to bottom right, var(--Pink), 
+        white, var(--Blue));
+
+    filter: drop-shadow(0 0 0.75rem black);
+  box-shadow: inset -25px -25px 40px rgba(0,0,0,.5);
+}
+
+
+
+
+.sa lmon_spot {
+	height: 40px;
+	width: 40px;
+	background: var(--LightSalmon);
+	border: 4px solid var(--Salmon);
+	border-radius: 44%;
+	margin-bottom: 75px;
+	transform: skew(-43deg);
+}
+
+.bl ue_spot {
+	height: 40px;
+	width: 40px;
+	background: var(--Bubbles);
+	border: 4px solid var(--ItalianSkyBlue);
+	border-radius: 44%;
+	margin-bottom: 75px;
+	transform: skew(-43deg);
+}
+
+.wh ite_spot {
+	height: 40px;
+	width: 40px;
+	background: wheat;
+	border: 4px solid blanchedalmond;
+	border-radius: 44%;
+	margin-bottom: 75px;
+	transform: skew(-43deg);
+}
