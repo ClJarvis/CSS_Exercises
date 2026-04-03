@@ -196,17 +196,52 @@ linear-gradient(
   box-shadow: inset -25px -25px 40px rgba(0,0,0,.5);  
 }
 
-
+/* 2026 Eggs */
 .egg_green{
 	height: 415px;
 	width: 275px;
-	aspect-ratio: 3 / 4;
+	
     background:
 	linear-gradient(to bottom,
 		var(--HighlightGreen), var(--LgGreen), var(--DarkGreen));
 	  filter: drop-shadow(0 0 0.75rem black);
-	box-shadow: inset -25px -25px 40px rgba(0,0,0,.5);;
+	box-shadow: inset -25px -25px 40px rgba(0,0,0,.5);
+
+	/*background-image: url("christmas-2025/jawa.jpg"); */
 }
+
+
+.egg_bg {
+	background: linear-gradient(to top, var(--DarkPurple), var(--MainPurple));
+	height: 379px;
+	width: 244px;
+    filter: drop-shadow(0 0 0.75rem black);
+	box-shadow: inset -25px -25px 40px rgba(0,0,0,.5);
+}
+
+.egg_robin {
+
+
+	background:
+	linear-gradient(to bottom,
+		#6bc3c7, #00909b,  #015e6a, #01373e);
+
+	  filter: drop-shadow(0 0 0.75rem black);
+ 	box-shadow: inset -25px -25px 40px rgba(0,0,0,.5);
+}
+
+.egg_mallard {
+	height: 330px;
+	width: 200px;
+	background:
+	linear-gradient(to bottom, #EED930, #ECFF80, #F6FF65, #BFA51A);
+	 filter: drop-shadow(0 0 0.75rem black);
+	box-shadow: inset -25px -25px 40px rgba(0,0,0,.5);
+
+}
+
+
+/* End 2026 Eggs   */
 
 .egg_radial {
     background: 
