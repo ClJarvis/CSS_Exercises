@@ -1,0 +1,524 @@
+:root {
+	--sweatergreen: #3d8425;
+	--SweaterDkGreen: #52621e;
+	--SweaterDarkRed: #611913;
+	--SweaterRed:  #B11313;
+	--offWhite: #bdadad;
+
+	--Green: #2c786c;
+    --DarkGreen: #004445;
+}
+
+
+body {
+	overflow: hidden;
+	padding: 0;
+	margin: 0;
+	color: white;
+}
+
+.main {
+	background: rgb(0 0 0);
+	height: 75%;
+	width: 90vw;
+	padding: 100px;
+	flex-wrap: wrap;
+	flex-direction: row;
+}
+
+.flex-container > div {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	width: 100%;
+}
+
+/* SWEATER SWEATER     ////// */
+
+ .sweater {
+	height: 100%;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+    background-image: linear-gradient(var(--DarkGreen) 60%, #01120f);
+	flex-direction: row;
+	overflow: hidden;
+
+}
+.collar, .base, .redzagtop, .redzagbttm, .toprow, .secndrow  {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  width: 100%;
+  justify-content: center;
+  align-items: center; 
+  position: relative;
+}
+
+
+.collar, .base {
+  flex-direction: row;
+  flex-wrap: nowrap;
+  width: 100%;
+  justify-content: center;
+  align-items: center; 
+  position: relative;
+}
+
+
+
+.stitch {
+	background-image: linear-gradient(var(--DarkGreen) 60%, var(--Green));
+	border: 4px dashed var(--SweaterDarkRed);
+	border-right: 2px dashed var(--SweaterDarkRed);
+	border-left: 2px dashed var(--SweaterDarkRed);
+	height: 34px;
+	width: 9.09%;
+	padding: 2px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.stitch p {
+	transform: rotate(90deg);
+}
+
+
+.torso {
+	height: 82%;
+	width: 100%;
+	background-image:
+        url(https://i.imgur.com/uYjnk8N.png),
+           url(https://i.imgur.com/iAGD6MA.png),
+           url(https://i.imgur.com/hIJDjbg.png);
+    display: flex;
+	justify-content: center;
+
+}
+
+
+
+.wrapper {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;	
+}
+
+
+.skyrow {
+	width: 100%;
+	height: 8px;
+	background: var(--SweaterDarkRed);
+	position: relative;
+}
+
+.groundrow {
+	width: 100%;
+	height: 8px;
+	background: var(--SweaterDarkRed);
+	position: relative;
+}
+
+.droids {
+	width: 100%;
+	height: 470px;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	align-items: center;
+
+}
+
+.droids_back {
+	width: 100%;
+	height: 400px;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	align-items: flex-end;
+
+}
+
+.BD-72 {
+	width: 200px;
+	height: 300px;
+	background-image: linear-gradient(var(--DarkGreen) 60%, var(--Green));
+
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+
+}
+
+.BD-72_head {
+	width: 100px;
+	height: 25px;
+	background-color: var(--sweatergreen);
+	border: 4px solid white;
+
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+
+}
+
+.antenna_wrapper {
+   width: 100px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+.antenna {
+	width: 6px;
+	height: 18px;
+	background-color: white;
+}
+
+
+.eyes {
+	width: 12px;
+	height: 12px;
+	background-color: var(--SweaterDarkRed);
+}
+
+.BD-72_neck, .BD-72_leg {
+	width: 8px;
+	height: 10px;
+	background-color: white;
+}
+
+.BD-72_body {
+	width: 80px;
+	height: 90px;
+	background-color: var(--sweatergreen);
+	border: 4px groove white;
+	border-radius: 4%;
+	display: flex;
+	justify-content: center;
+}
+
+.RedLights{
+	width: 70px;
+	height: 10px;
+	background-color: var(--SweaterDarkRed);
+}
+
+.BD-72_leg_container {
+	width: 38px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-direction: row;
+}
+
+.BD-72_feet_container {
+	width: 110px;
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	flex-direction: row;
+}
+
+.BD-72_foot {
+	width: 20px;
+	height: 6px;
+	background-color: white;
+	border: 4px solid white;
+}
+
+.Gonk_body{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+}
+
+.Gonk_section1 {
+	width: 150px;
+	height: 50px;
+	background-color: var(--sweatergreen);
+	border: 4px solid white;
+	border-bottom-color: transparent;
+	border-radius: 5%;
+	margin-top: -272px;
+	position: absolute;
+
+}
+.Gonk_section2 {
+	width: 180px;
+	height: 50px;
+	background-color: var(--sweatergreen);
+	border: 4px solid white;
+	border-bottom-color: transparent;
+	border-radius: 5%;
+	display: flex;
+	justify-content: center;
+}
+
+.Gonk_face {
+	width: 120px;
+	height: 40px;
+	background-color: var(--sweatergreen);
+	border: 4px solid white;
+	border-radius: 5%;
+	margin-top: -30px;
+	position: relative;
+}
+
+.Gonk_section3 {
+	width: 200px;
+	height: 16px;
+	background-color: var(--sweatergreen);
+	border: 2px solid white;
+	border-radius: 5%;
+
+}
+
+.Button{
+	height: 40px;
+	width: 60px;
+	background-color: var(--SweaterDarkRed);
+	margin-top: 4px;
+	margin-left: 5px;
+}
+
+.Gonk_section4 {
+	width: 180px;
+	height: 50px;
+	background-color: var(--sweatergreen);
+	border: 4px solid white;
+	border-top-color: transparent;
+	border-radius: 5%;
+
+	display: flex;
+	justify-content: flex-start;
+
+}
+.Gonk_section5 {
+	width: 150px;
+	height: 50px;
+	background-color: var(--sweatergreen);
+	border: 4px solid white;
+	border-top-color: transparent;
+	border-radius: 5%;
+
+	margin-top: -5px;
+
+}
+
+.Gonk_feet_container {
+	width: 130px;
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	flex-direction: row;
+	gap: 10px;
+}
+
+.Gonk_foot {
+	width: 60px;
+	height: 26px;
+	background-color: var(--sweatergreen);
+	border: 4px solid white;
+}
+
+/* BB-8 */
+
+.BB-8_body {
+	display: flex;
+	justify-content: center;
+	align-items: baseline;
+	flex-direction: column;
+}
+
+.BB-8_head {
+	width: 100px;
+	height: 60px;
+	background-color: var(--sweatergreen);
+	border: 4px solid white;
+	border-top-right-radius: 50%;
+	border-top-left-radius: 50%;
+	margin-bottom: -18px;
+	margin-left: 50px;
+	z-index: 2;
+	display: flex;
+	justify-content: flex-end;
+
+}
+
+.BB-8 {
+	width: 200px;
+	height: 200px;
+	background-color: var(--sweatergreen);
+	border: 4px solid white;
+	border-radius: 50%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+}
+
+.BB_circle {
+	width: 100px;
+	height: 100px;
+	border-radius: 50%;
+	border: 16px var(--SweaterDarkRed) groove;
+}
+
+.BB_projector {
+	height: 14px;
+	width: 14px;
+	background-color: var(--SweaterDarkRed);
+	border-radius: 50%;
+	margin-right: 22px;
+	margin-top: 22px;
+	position: absolute;
+}
+
+.BB_eye {
+	height: 34px;
+	width: 34px;
+	background-color: var(--SweaterDarkRed);
+	border-radius: 50%;
+	margin-right: 42px;
+	margin-top: 5px;
+	position: absolute;
+}
+
+.BB_antenna {
+	width: 4px;
+	height: 25px;
+	background-color: white;
+	margin-top: -14px;
+	margin-right: 8px;
+	position: absolute;
+}
+
+
+/* R2-D2   */
+
+.R2D2 {
+	display: flex;
+	justify-content: center;
+	align-items: center; 
+	overflow: hidden;
+	flex-direction: column;
+	background-color: var(--sweatergreen);
+}
+
+.head {
+	height: 80px;
+	width: 200px;
+	border-top-left-radius: 50%;
+	border-top-right-radius: 50%;
+	display: flex;
+	justify-content: center;
+	align-items: center; 
+	overflow: hidden;
+	flex-direction: column;
+	border: 4px solid white;
+	border-bottom: 1px solid white;
+}
+
+.eye {
+	height: 20px;
+	width: 20px;
+	border: 6px solid white;
+	background-color: white;
+}
+
+.projector {
+	height: 14px;
+	width: 14px;
+	background-color: var(--SweaterDarkRed);
+	border-radius: 50%;
+	margin-left: 68px;
+}
+
+.midrow{
+	overflow: visible;
+
+}
+
+.droidTorso {
+	height:200px;
+	width: 200px;
+	display: flex;
+	justify-content: space-around;
+	align-items: center; 
+	overflow: hidden;
+	flex-direction: column;
+	border: 4px solid white;
+	border-top: 2px solid transparent;
+	border-bottom-left-radius: 20%;
+	border-bottom-right-radius: 20%;
+
+}
+
+.box {
+	height: 10px;
+	width: 50px;
+	background-color: var(--SweaterDarkRed);
+}
+
+.emptybox{
+	background-color: var(--SweaterDarkRed);
+	height: 20px;
+}  
+
+.openbox{
+	height: 60px;
+	width: 40px;
+	border:2px solid var(--SweaterDarkRed);
+	display: flex;
+	flex-direction: column;
+	justify-content: space-around;
+	align-items: center;
+}
+
+.circle {
+    height: 22px;
+    width: 22px;
+	background-color: var(--SweaterDarkRed);
+}
+
+.legs {
+	height: 200px;
+	width: 240px;
+	border: 2px solid white;
+	display: flex;
+	justify-content: center;
+	align-items: center; 
+	overflow: visible;
+	border-top-left-radius: 6%;
+	border-top-right-radius: 6%;
+	border-bottom: 2px solid transparent; 
+}
+
+.feetRow{
+	height: 20px;
+	width: 280px;
+	
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+
+}
+
+.foot{
+	height: 10px;
+	width: 40px;
+	border: 4px solid white;
+	border-top: 2px solid transparent;
+}
+
+.spacerFoot{
+	height: 10px;
+	width: 40px;
+}
