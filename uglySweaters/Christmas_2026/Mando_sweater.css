@@ -6,7 +6,7 @@
 	--offWhite: #bdadad;
 
 	--Green: #2c786c;
-    --DarkGreen: #004445;
+    --DarkGreen: #12363b;
 }
 
 
@@ -41,7 +41,7 @@ body {
 	display: flex;
 	justify-content: center;
 	align-items: center;
-    background-image: linear-gradient(var(--DarkGreen) 60%, #01120f);
+    background: var(--DarkGreen);
 	flex-direction: row;
 	overflow: hidden;
 
@@ -69,10 +69,10 @@ body {
 
 
 .stitch {
-	background-image: linear-gradient(var(--DarkGreen) 60%, var(--Green));
-	border: 4px dashed var(--SweaterDarkRed);
-	border-right: 2px dashed var(--SweaterDarkRed);
-	border-left: 2px dashed var(--SweaterDarkRed);
+	background: var(--DarkGreen);
+	border: 4px dashed var(--sweatergreen);
+	border-right: 2px dashed var(--sweatergreen);
+	border-left: 2px dashed var(--sweatergreen);
 	height: 34px;
 	width: 9.09%;
 	padding: 2px;
@@ -112,18 +112,18 @@ body {
 .skyrow {
 	width: 100%;
 	height: 8px;
-	background: var(--SweaterDarkRed);
+	background: var(--SweaterDkGreen);
 	position: relative;
 }
 
 .groundrow {
 	width: 100%;
 	height: 8px;
-	background: var(--SweaterDarkRed);
+	background: var(--SweaterDkGreen);
 	position: relative;
 }
 
-.droids {
+.Grogu {
 	width: 100%;
 	height: 470px;
 	display: flex;
@@ -143,150 +143,76 @@ body {
 
 }
 
-.BD-72 {
-	width: 200px;
-	height: 300px;
-	background-image: linear-gradient(var(--DarkGreen) 60%, var(--Green));
 
+.Grogu_wrapper {
 	display: flex;
 	justify-content: center;
-	align-items: center;
-	flex-direction: column;
-
-}
-
-.BD-72_head {
-	width: 100px;
-	height: 25px;
-	background-color: var(--sweatergreen);
-	border: 4px solid white;
-
-	display: flex;
-	justify-content: space-around;
-	align-items: center;
-
-}
-
-.antenna_wrapper {
-   width: 100px;
-   display: flex;
-   justify-content: space-between;
-   align-items: center;
-}
-
-.antenna {
-	width: 6px;
-	height: 18px;
-	background-color: white;
-}
-
-
-.eyes {
-	width: 12px;
-	height: 12px;
-	background-color: var(--SweaterDarkRed);
-}
-
-.BD-72_neck, .BD-72_leg {
-	width: 8px;
-	height: 10px;
-	background-color: white;
-}
-
-.BD-72_body {
-	width: 80px;
-	height: 90px;
-	background-color: var(--sweatergreen);
-	border: 4px groove white;
-	border-radius: 4%;
-	display: flex;
-	justify-content: center;
-}
-
-.RedLights{
-	width: 70px;
-	height: 10px;
-	background-color: var(--SweaterDarkRed);
-}
-
-.BD-72_leg_container {
-	width: 38px;
-	display: flex;
-	justify-content: space-between;
 	align-items: center;
 	flex-direction: row;
 }
 
-.BD-72_feet_container {
-	width: 110px;
+
+.Grogu_left_ear {
+	width: 180px;
+	height: 100px;
+	background-color: var(--sweatergreen);
+
+	border-bottom-left-radius: 100%;
+
+	display: flex;
+	justify-content: center;
+}
+
+.Grogu_face {
+	width: 220px;
+	height: 220px;
+	background-color: var(--sweatergreen);
+
+	border-radius: 30%;
+	position: relative;
+
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.Grogu_right_ear {
+	width: 180px;
+	height: 100px;
+	background-color: var(--sweatergreen);
+
+	border-bottom-right-radius: 100%;
+	display: flex;
+	justify-content: center;
+}
+
+.Grogu_eyes_wrapper {
+	width: 200px;
 	display: flex;
 	justify-content: space-evenly;
 	align-items: center;
 	flex-direction: row;
 }
 
-.BD-72_foot {
-	width: 20px;
-	height: 6px;
-	background-color: white;
-	border: 4px solid white;
-}
+.Grogu_eyes {
+	width: 40px;
+	height: 40px;
+	background-color: black;
+	border-radius: 50%;
 
-.Gonk_body{
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	flex-direction: column;
-}
-
-.Gonk_section1 {
-	width: 150px;
-	height: 50px;
-	background-color: var(--sweatergreen);
-	border: 4px solid white;
-	border-bottom-color: transparent;
-	border-radius: 5%;
-	margin-top: -272px;
-	position: absolute;
-
-}
-.Gonk_section2 {
-	width: 180px;
-	height: 50px;
-	background-color: var(--sweatergreen);
-	border: 4px solid white;
-	border-bottom-color: transparent;
-	border-radius: 5%;
-	display: flex;
-	justify-content: center;
-}
-
-.Gonk_face {
-	width: 120px;
-	height: 40px;
-	background-color: var(--sweatergreen);
-	border: 4px solid white;
-	border-radius: 5%;
-	margin-top: -30px;
-	position: relative;
-}
-
-.Gonk_section3 {
-	width: 200px;
-	height: 16px;
-	background-color: var(--sweatergreen);
-	border: 2px solid white;
-	border-radius: 5%;
 
 }
 
-.Button{
-	height: 40px;
-	width: 60px;
-	background-color: var(--SweaterDarkRed);
-	margin-top: 4px;
-	margin-left: 5px;
+.Grogu_pupil{
+	width: 9px;
+	height: 9px;
+	background-color: var(--offWhite);
+	border-radius: 50%;
 }
+
 
 .Gonk_section4 {
 	width: 180px;
