@@ -163,6 +163,15 @@ body {
 	justify-content: center;
 }
 
+.bar{
+	width: 220px;
+	height: 10px;
+	background-color: var(--sweatergreen);
+
+	margin-bottom: 210;
+  position: absolute;
+}
+
 .Grogu_face {
 	width: 220px;
 	height: 220px;
@@ -174,6 +183,7 @@ body {
 	display: flex;
 	justify-content: center;
 	align-items: center;
+	flex-direction: column;
 }
 
 .Grogu_right_ear {
