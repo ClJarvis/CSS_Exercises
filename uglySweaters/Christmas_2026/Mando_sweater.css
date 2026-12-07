@@ -108,20 +108,7 @@ body {
 	align-items: center;	
 }
 
-
-.skyrow {
-	width: 100%;
-	height: 8px;
-	background: var(--SweaterDkGreen);
-	position: relative;
-}
-
-.groundrow {
-	width: 100%;
-	height: 8px;
-	background: var(--SweaterDkGreen);
-	position: relative;
-}
+//* Character Sectiion     Character Sectiion   Character Sectiion   */
 
 .Grogu {
 	width: 100%;
@@ -146,20 +133,18 @@ body {
 	width: 180px;
 	height: 100px;
 	background-color: var(--sweatergreen);
-
 	border-bottom-left-radius: 100%;
-
-	display: flex;
-	justify-content: center;
 }
 
-.bar{
+.stud {
 	width: 150px;
 	height: 30px;
 	background-color: var(--sweatergreen);
-
 	margin-bottom: 210;
-  position: absolute;
+    position: absolute;
+    border-top-left-radius: 15%;
+    border-top-right-radius: 15%;
+
 }
 
 .Grogu_face {
@@ -180,10 +165,7 @@ body {
 	width: 180px;
 	height: 100px;
 	background-color: var(--sweatergreen);
-
 	border-bottom-right-radius: 100%;
-	display: flex;
-	justify-content: center;
 }
 
 .Grogu_eyes_wrapper {
