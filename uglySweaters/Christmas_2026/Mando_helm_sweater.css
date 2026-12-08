@@ -108,13 +108,14 @@ body {
 
 //* Character Sectiion     Character Sectiion   Character Sectiion   */
 
-.Character{
+.Character {
 	width: 100%;
 	height: 470px;
 	display: flex;
 	flex-direction: row;
 	justify-content: space-around;
 	align-items: center;
+	
 }
 
 
@@ -122,18 +123,73 @@ body {
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	flex-direction: row;
+	flex-direction: column;
+	margin-bottom: 50px;
+
+}
+
+.top_helm {
+	width: 210px;
+	height: 150px;
+
+	position: relative;
+
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+	flex-direction: column;
+	margin-bottom: -3;
+	z-index: 1;
+}
+
+.top {
+	width: 54px;
+	height: 8px;
+	background-color: var(--SilverHelm);
+	border: 3px solid black;
+	border-bottom: transparent;
+	top-border-radius: 5%;
+	position: relative;
+	margin-bottom: -3px;
+	z-index: 5;
+}
+
+.mid {
+	width: 140px;
+	height: 12px;
+	background-color: var(--SilverHelm);
+	border: 3px solid black;
+
+	border-bottom: transparent;
+	border-top-radius: 5%;
+	position: relative;
+	margin-bottom: -3px;
+	z-index: 3;
+
+}
+.bottom{
+	width: 180px;
+	height: 20px;
+	background-color: var(--SilverHelm);
+	border: 3px solid black;
+
+	border-bottom: transparent;
+	border-top-radius: 11%;
+	position: relative;
+	z-index: 2;
+
+
 }
 
 
 .Mando_helm {
 	width: 210px;
-	height: 255px;
+	height: 210px;
 	background-color: var(--SilverHelm);
 	border: 3px solid black;
 	position: relative;
 
-    border-radius: 100% / 80% 80% 0% 0%;
+
 
 	display: flex;
 	justify-content: flex-end;
@@ -143,13 +199,13 @@ body {
 
 .visor {
 	width: 170px;
-	height: 20px;
+	height: 30px;
 	background: black;
 
 }
 
 .bridge {
-	width: 30px;
+	width: 50px;
 	height: 140px;
 	background: black;
 }
