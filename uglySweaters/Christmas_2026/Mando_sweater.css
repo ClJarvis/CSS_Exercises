@@ -67,7 +67,6 @@ body {
 }
 
 
-
 .stitch {
 	background: var(--DarkGreen);
 	border: 4px dashed var(--sweatergreen);
@@ -95,9 +94,7 @@ body {
            url(https://i.imgur.com/hIJDjbg.png);
     display: flex;
 	justify-content: center;
-
 }
-
 
 
 .wrapper {
@@ -117,7 +114,6 @@ body {
 	flex-direction: row;
 	justify-content: space-around;
 	align-items: center;
-
 }
 
 
@@ -144,7 +140,6 @@ body {
     position: absolute;
     border-top-left-radius: 15%;
     border-top-right-radius: 15%;
-
 }
 
 .Grogu_face {
@@ -185,7 +180,6 @@ body {
 	display: flex;
 	justify-content: center;
 	align-items: center;
-
 }
 
 .Grogu_pupil{
