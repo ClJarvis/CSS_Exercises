@@ -1,0 +1,155 @@
+:root {
+	--sweatergreen: #3d8425;
+	--SweaterDkGreen: #384311;
+	--SweaterDarkRed: #611913;
+	--SweaterRed:  #B11313;
+	--offWhite: #bdadad;
+	--SilverHelm: #73707e;
+
+	--Green: #2c786c;
+    --DarkGreen: #12363b;
+}
+
+
+body {
+	overflow: hidden;
+	padding: 0;
+	margin: 0;
+	color: white;
+}
+
+.main {
+	background: rgb(0 0 0);
+	height: 75%;
+	width: 90vw;
+	padding: 100px;
+	flex-wrap: wrap;
+	flex-direction: row;
+}
+
+.flex-container > div {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	width: 100%;
+}
+
+/* SWEATER SWEATER     ////// */
+
+ .sweater {
+	height: 100%;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+    background: var(--SweaterDarkRed);
+	flex-direction: row;
+	overflow: hidden;
+
+}
+.collar, .base, .redzagtop, .redzagbttm, .toprow, .secndrow  {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  width: 100%;
+  justify-content: center;
+  align-items: center; 
+  position: relative;
+}
+
+
+.collar, .base {
+  flex-direction: row;
+  flex-wrap: nowrap;
+  width: 100%;
+  justify-content: center;
+  align-items: center; 
+  position: relative;
+}
+
+
+.stitch {
+	background: var(--SweaterRed);
+	border: 4px dashed var(--SweaterDarkRed);
+	border-right: 2px dashed var(--SweaterDarkRed);
+	border-left: 2px dashed var(--SweaterDarkRed);
+	height: 34px;
+	width: 9.09%;
+	padding: 2px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.stitch p {
+	transform: rotate(90deg);
+}
+
+
+.torso {
+	height: 82%;
+	width: 100%;
+	background-image:
+        url(https://i.imgur.com/uYjnk8N.png),
+           url(https://i.imgur.com/iAGD6MA.png),
+           url(https://i.imgur.com/hIJDjbg.png);
+    display: flex;
+	justify-content: center;
+}
+
+
+.wrapper {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;	
+}
+
+//* Character Sectiion     Character Sectiion   Character Sectiion   */
+
+.Character{
+	width: 100%;
+	height: 470px;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	align-items: center;
+}
+
+
+.Mando_wrapper {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: row;
+}
+
+
+.Mando_helm {
+	width: 210px;
+	height: 255px;
+	background-color: var(--SilverHelm);
+	border: 3px solid black;
+	position: relative;
+
+    border-radius: 100% / 80% 80% 0% 0%;
+
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+	flex-direction: column;
+}
+
+.visor {
+	width: 170px;
+	height: 20px;
+	background: black;
+
+}
+
+.bridge {
+	width: 30px;
+	height: 140px;
+	background: black;
+}
