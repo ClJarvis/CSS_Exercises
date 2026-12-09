@@ -15,7 +15,6 @@ body {
 	overflow: hidden;
 	padding: 0;
 	margin: 0;
-	color: white;
 }
 
 .main {
@@ -25,6 +24,7 @@ body {
 	padding: 100px;
 	flex-wrap: wrap;
 	flex-direction: row;
+	color: white;
 }
 
 .flex-container > div {
@@ -70,9 +70,9 @@ body {
 
 .stitch {
 	background: var(--SweaterRed);
-	border: 4px dashed var(--SweaterDarkRed);
-	border-right: 2px dashed var(--SweaterDarkRed);
-	border-left: 2px dashed var(--SweaterDarkRed);
+	border: 4px dashed var(--offWhite);
+	border-right: 2px dashed var(--offWhite);
+	border-left: 2px dashed var(--offWhite);
 	height: 34px;
 	width: 9.09%;
 	padding: 2px;
@@ -167,7 +167,8 @@ body {
 	z-index: 3;
 
 }
-.bottom{
+
+.bottom {
 	width: 180px;
 	height: 20px;
 	background-color: var(--SilverHelm);
@@ -178,9 +179,23 @@ body {
 	position: relative;
 	z-index: 2;
 
-
+	display: flex;
+	justify-content: flex-end;
 }
 
+.light {
+	width: 20px;
+	height: 20px;
+	background: #969292;
+}
+
+.light2 {
+	width: 20px;
+	height: 20px;
+	background: #969292;
+	margin-top: 20px;
+  	margin-right: 10px;
+  }
 
 .Mando_helm {
 	width: 210px;
@@ -188,7 +203,6 @@ body {
 	background-color: var(--SilverHelm);
 	border: 3px solid black;
 	position: relative;
-
 
 
 	display: flex;
@@ -208,4 +222,7 @@ body {
 	width: 50px;
 	height: 140px;
 	background: black;
+	border-bottom: 2px solid var(--SilverHelm);
 }
+
+	
