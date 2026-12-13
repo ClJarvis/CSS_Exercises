@@ -1,13 +1,8 @@
 :root {
-	--sweatergreen: #3d8425;
-	--SweaterDkGreen: #384311;
 	--SweaterDarkRed: #611913;
 	--SweaterRed:  #B11313;
 	--offWhite: #bdadad;
 	--SilverHelm: #73707e;
-
-	--Green: #2c786c;
-    --DarkGreen: #12363b;
 }
 
 
@@ -173,7 +168,7 @@ body {
 	background-color: var(--SilverHelm);
 	border: 3px solid black;
 
-border-bottom: transparent;
+    border-bottom: transparent;
 	position: relative;
 	z-index: 2;
 
