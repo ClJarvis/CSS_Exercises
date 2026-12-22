@@ -1,0 +1,254 @@
+:root {
+	--SweaterDarkRed: #611913;
+	--SweaterRed:  #B11313;
+	--offWhite: #bdadad;
+	--SilverHelm: #73707e;
+}
+
+
+body {
+	overflow: hidden;
+	padding: 0;
+	margin: 0;
+}
+
+.main {
+	background: rgb(0 0 0);
+	height: 75%;
+	width: 90vw;
+	padding: 100px;
+	flex-wrap: wrap;
+	flex-direction: row;
+	color: white;
+}
+
+.flex-container > div {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	width: 100%;
+}
+
+/* SWEATER SWEATER     ////// */
+
+ .sweater {
+	height: 100%;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+    background: var(--SweaterRed);
+	flex-direction: row;
+	overflow: hidden;
+
+}
+.collar, .base, .redzagtop, .redzagbttm, .toprow, .secndrow  {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  width: 100%;
+  justify-content: center;
+  align-items: center; 
+  position: relative;
+}
+
+
+.collar, .base {
+  flex-direction: row;
+  flex-wrap: nowrap;
+  width: 100%;
+  justify-content: center;
+  align-items: center; 
+  position: relative;
+}
+
+
+.stitch {
+	background: var(--SweaterRed);
+	border: 4px dashed var(--offWhite);
+	border-right: 2px dashed var(--offWhite);
+	border-left: 2px dashed var(--offWhite);
+	height: 34px;
+	width: 9.09%;
+	padding: 2px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.stitch p {
+	transform: rotate(90deg);
+}
+
+
+.torso {
+	height: 82%;
+	width: 100%;
+	background-image:
+        url(https://i.imgur.com/uYjnk8N.png),
+           url(https://i.imgur.com/iAGD6MA.png),
+           url(https://i.imgur.com/hIJDjbg.png);
+    display: flex;
+	justify-content: center;
+}
+
+
+.wrapper {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;	
+}
+
+//* Character Sectiion     Character Sectiion   Character Sectiion   */
+
+.Character {
+	width: 100%;
+	height: 470px;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	align-items: center;
+	
+}
+
+
+.Mando_wrapper {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	margin-bottom: 50px;
+
+}
+
+.top_helm {
+	width: 210px;
+	height: 150px;
+
+	position: relative;
+
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+	flex-direction: column;
+	margin-bottom: -3;
+	z-index: 1;
+}
+
+
+.point {
+	width:  16px;
+	height: 8px;
+	background-color: black;
+	border: 3px solid black;
+	border-bottom: transparent;
+
+	position: relative;
+}
+
+.top_wrapper {
+	width: 218px;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	position: relative;
+	margin-bottom: -3px;
+	z-index: 5;
+}
+
+.top {
+	width: 64px;
+	height: 16px;
+	background-color: black;
+	border: 3px solid black;
+	border-bottom: transparent;
+
+	position: relative;
+	margin-bottom: -3px;
+	z-index: 5;
+}
+
+.top_points {
+	width: 16px;
+	height: 16px;
+	background-color: black;
+	border: 3px solid black;
+	border-bottom: transparent;
+
+	position: relative;
+	margin-bottom: -3px;
+	z-index: 5;
+}
+
+.mid {
+	width: 180px;
+	height: 12px;
+	background-color: black;
+	border: 3px solid black;
+	border-bottom: transparent;
+
+	position: relative;
+	margin-bottom: -3px;
+	z-index: 3;
+
+}
+
+.bottom {
+	width: 180px;
+	height: 20px;
+	background-color: black;
+	border: 3px solid black;
+
+  border-bottom: transparent;
+	position: relative;
+	z-index: 2;
+
+	display: flex;
+	justify-content: flex-end;
+}
+
+.light {
+	width: 20px;
+	height: 20px;
+	background: var(--offWhite);
+}
+
+.light2 {
+	width: 20px;
+	height: 20px;
+	background: var(--offWhite);
+	margin-top: 20px;
+  	margin-right: 10px;
+  }
+
+.Mando_helm {
+	width: 210px;
+	height: 210px;
+	background-color: black;
+	border: 3px solid black;
+	position: relative;
+
+
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+	flex-direction: column;
+}
+
+.visor {
+	width: 170px;
+	height: 10px;
+	background: var(--SweaterRed);
+
+}
+
+.bridge {
+	width: 50px;
+	height: 140px;
+	background: var(--SweaterRed);
+	border-bottom: 2px solid black;
+}
+
+	
