@@ -113,6 +113,17 @@ body {
 	
 }
 
+.Character_wrapper {
+	display: flex;
+	width: 900px;
+	height: 470px;
+	border: 8px green solid;
+
+	flex-direction: row;
+	justify-content: space-evenly;
+	align-items: center;
+}
+
 
 .Mando_wrapper {
 	display: flex;
@@ -210,14 +221,14 @@ body {
 }
 
 .light {
-	width: 20px;
-	height: 20px;
+	width: 15px;
+	height: 15px;
 	background: var(--offWhite);
 }
 
 .light2 {
-	width: 20px;
-	height: 20px;
+	width: 15px;
+	height: 15px;
 	background: var(--offWhite);
 	margin-top: 20px;
   	margin-right: 10px;
@@ -232,14 +243,40 @@ body {
 
 
 	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: row;
+}
+
+
+.cheek{
+ width: 20px;
+ height: 60px;
+ background: var(--SweaterRed);
+ margin-top: 100px;
+}
+
+.ck2 {
+	height: 40px;
+	margin-top: 120px;
+}
+
+.ck3 {
+	height: 20PX;
+	margin-top: 160px;
+}
+
+
+.face {
+  display: flex;
 	justify-content: flex-end;
 	align-items: center;
 	flex-direction: column;
 }
 
 .visor {
-	width: 170px;
-	height: 10px;
+	width: 140px;
+	height: 20px;
 	background: var(--SweaterRed);
 
 }
@@ -250,5 +287,22 @@ body {
 	background: var(--SweaterRed);
 	border-bottom: 2px solid black;
 }
+
+
+.dkSaber {
+	width: 200px;
+	height: 30px;
+	background: black;
+  border: 4px white solid;
+	display: flex;
+	justify-content: center;
+	transform: rotate(45deg);
+
+}
+
+.dkSaber_right{
+	transform: rotate(-45deg);
+}
+
 
 	
